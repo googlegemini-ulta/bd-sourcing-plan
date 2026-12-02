@@ -1,0 +1,233 @@
+{
+  "partners": [
+    {
+      "partner_id": "PRT-01",
+      "name": "My One",
+      "type": "Dealer",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator"
+      ],
+      "payment_24_7": true,
+      "url": "N/A (Dealer Line)"
+    },
+    {
+      "partner_id": "PRT-02",
+      "name": "Minister",
+      "type": "Dealer",
+      "status": "limited",
+      "categories": [
+        "google_tv",
+        "refrigerator"
+      ],
+      "payment_24_7": true,
+      "url": "https://ministerbd.com"
+    },
+    {
+      "partner_id": "PRT-03",
+      "name": "Butterfly",
+      "type": "Dealer",
+      "status": "inactive",
+      "categories": [
+        "google_tv",
+        "refrigerator"
+      ],
+      "payment_24_7": false,
+      "url": "https://butterflygroupbd.com"
+    },
+    {
+      "partner_id": "PRT-04",
+      "name": "Pickaboo",
+      "type": "Online / B2B",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator",
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://www.pickaboo.com"
+    },
+    {
+      "partner_id": "PRT-05",
+      "name": "Daraz Bangladesh",
+      "type": "Online Marketplace",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator",
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://www.daraz.com.bd"
+    },
+    {
+      "partner_id": "PRT-06",
+      "name": "TechLand BD",
+      "type": "Tech Retail",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://www.techlandbd.com"
+    },
+    {
+      "partner_id": "PRT-07",
+      "name": "Electronics Bangladesh",
+      "type": "Electronics Retail",
+      "status": "active",
+      "categories": [
+        "refrigerator",
+        "google_tv"
+      ],
+      "payment_24_7": true,
+      "url": "https://electronics.com.bd"
+    },
+    {
+      "partner_id": "PRT-08",
+      "name": "Gadget & Gear",
+      "type": "Official Reseller",
+      "status": "active",
+      "categories": [
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://gadgetandgear.com"
+    },
+    {
+      "partner_id": "PRT-09",
+      "name": "Apple Gadgets BD",
+      "type": "Gadget Retail",
+      "status": "active",
+      "categories": [
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://www.applegadgetsbd.com"
+    },
+    {
+      "partner_id": "PRT-10",
+      "name": "Star Tech",
+      "type": "Tech Retail",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://www.startech.com.bd"
+    },
+    {
+      "partner_id": "PRT-11",
+      "name": "Walton e-Plaza",
+      "type": "Brand Chain",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator",
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://eplaza.waltonbd.com"
+    },
+    {
+      "partner_id": "PRT-12",
+      "name": "Transcom Digital",
+      "type": "Electronics Chain",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator"
+      ],
+      "payment_24_7": true,
+      "url": "https://transcomdigital.com"
+    },
+    {
+      "partner_id": "PRT-13",
+      "name": "Rangs eMart",
+      "type": "Electronics Chain",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator"
+      ],
+      "payment_24_7": true,
+      "url": "https://rangsemart.com.bd"
+    },
+    {
+      "partner_id": "PRT-14",
+      "name": "Best Electronics",
+      "type": "Electronics Chain",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator"
+      ],
+      "payment_24_7": true,
+      "url": "https://bestelectronics.com.bd"
+    },
+    {
+      "partner_id": "PRT-15",
+      "name": "Singer Bangladesh",
+      "type": "Electronics Chain",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator"
+      ],
+      "payment_24_7": true,
+      "url": "https://singerbd.com"
+    },
+    {
+      "partner_id": "PRT-16",
+      "name": "Esquire Electronics",
+      "type": "Electronics Chain",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator"
+      ],
+      "payment_24_7": true,
+      "url": "https://esquireelectronicsltd.com"
+    },
+    {
+      "partner_id": "PRT-17",
+      "name": "Ryans Computers",
+      "type": "Tech Retail",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://www.ryans.com"
+    },
+    {
+      "partner_id": "PRT-18",
+      "name": "Sumash Tech",
+      "type": "Gadget Retail",
+      "status": "active",
+      "categories": [
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://www.sumashtech.com"
+    },
+    {
+      "partner_id": "PRT-19",
+      "name": "Othoba",
+      "type": "Multi-brand E-commerce",
+      "status": "active",
+      "categories": [
+        "google_tv",
+        "refrigerator",
+        "smartphone"
+      ],
+      "payment_24_7": true,
+      "url": "https://www.othoba.com"
+    }
+  ]
+}

@@ -1,20 +1,17 @@
 # bd-sourcing-plan
 
-Hybrid sourcing plan, partner directory, and **Instant Order Paid & Confirm** tracker for **Google TV**, **Refrigerator**, and **Smartphone** inventory in Bangladesh.
+Hybrid sourcing plan and order/payment state tracker for **Google TV**, **Refrigerator**, and **Smartphone** inventory across active dealer lines and online e-commerce platforms in Bangladesh.
 
-## Features
-- **`partners.json`**: Master directory of active dealers (`My One`, `Minister`) and 16+ online retail/tech partners (`Pickaboo`, `Daraz Bangladesh`, `TechLand BD`, `Electronics Bangladesh`, `Gadget & Gear`, `Apple Gadgets BD`, `Star Tech`, `Walton e-Plaza`, `Transcom Digital`, `Rangs eMart`, `Sumash Tech`, etc.).
-- **`instant_confirm.py`**: One-step command to record 24/7 payment (`paid` + `payment_ref` + `amount_bdt`) and immediately lock the order status as `confirmed`, with built-in guards against duplicate payments or reused transaction IDs.
-- **`summary.py`**: Live overview of confirmed pieces and total BDT paid.
+## Active Sourcing Channels
+- **Dealer Lines:** My One (Primary), Minister (Backup)
+- **Online Platforms:** Pickaboo, Daraz Bangladesh, TechLand BD, Electronics Bangladesh
 
-## Instant Order Paid & Confirm Usage
-Run a single command right after completing your 24/7 bank, MFS, card, or 0% EMI payment:
+## Initial Batch (`SRC-20261129-20PCS`)
+- **Total Target:** 20 pieces (7 Google TVs, 7 Refrigerators, 6 Smartphones)
+- **Payment Capability:** 24/7 bank transfer / MFS / online payment tracking with idempotent `order_id` and `payment_ref` logging to prevent duplicate orders or duplicate payments.
+
+## Usage
+Update order and payment status safely from the command line:
 ```bash
-python instant_confirm.py \
-  --order-id ORD-PHN-01 \
-  --source "Gadget & Gear" \
-  --payment-ref TXN987654321 \
-  --amount 360000 \
-  --method "24/7_online_card" \
-  --notes "iPhone 17 Pro Max 2 pcs confirmed"
+python update_order.py --order-id ORD-GTV-01 --order-status ordered --payment-status paid --payment-ref TXN123456 --source Pickaboo
 ```

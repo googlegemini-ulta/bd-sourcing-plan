@@ -1,201 +1,36 @@
 {
-  "plan_id": "SRC-20261202-20PCS",
-  "date": "2026-12-02",
-  "target_total_qty": 20,
-  "currency": "BDT",
-  "payment_availability": "24/7",
-  "sources_priority": [
-    "My One",
-    "Minister",
-    "Pickaboo",
-    "Daraz Bangladesh",
-    "TechLand BD",
-    "Electronics Bangladesh",
-    "Gadget & Gear",
-    "Apple Gadgets BD",
-    "Star Tech",
-    "Walton e-Plaza",
-    "Transcom Digital",
-    "Rangs eMart",
-    "Sumash Tech"
-  ],
+  "plan_id": "SRC-20261129-20PCS",
+  "date": "2026-11-29",
   "items": [
     {
       "order_id": "ORD-GTV-01",
       "category": "google_tv",
-      "model_preference": "32 Inch Google TV",
-      "target_qty": 3,
-      "primary_source": "Pickaboo",
-      "fallback_sources": [
-        "Daraz Bangladesh",
-        "TechLand BD",
-        "Star Tech",
-        "My One"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_mfs_or_bank",
-      "amount_bdt": 0,
+      "target_qty": 7,
       "order_status": "pending",
       "payment_status": "pending",
       "payment_ref": null,
-      "confirmed_at": null
+      "selected_source": "My One",
+      "notes": "Primary dealer line batch"
     },
     {
-      "order_id": "ORD-GTV-02",
-      "category": "google_tv",
-      "model_preference": "43 Inch 4K Google TV",
-      "target_qty": 2,
-      "primary_source": "TechLand BD",
-      "fallback_sources": [
-        "Pickaboo",
-        "Daraz Bangladesh",
-        "Transcom Digital",
-        "My One"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_mfs_or_bank",
-      "amount_bdt": 0,
-      "order_status": "pending",
-      "payment_status": "pending",
-      "payment_ref": null,
-      "confirmed_at": null
-    },
-    {
-      "order_id": "ORD-GTV-03",
-      "category": "google_tv",
-      "model_preference": "55 Inch 4K Google TV",
-      "target_qty": 2,
-      "primary_source": "Daraz Bangladesh",
-      "fallback_sources": [
-        "Pickaboo",
-        "Rangs eMart",
-        "TechLand BD",
-        "My One"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_mfs_or_bank",
-      "amount_bdt": 0,
-      "order_status": "pending",
-      "payment_status": "pending",
-      "payment_ref": null,
-      "confirmed_at": null
-    },
-    {
-      "order_id": "ORD-FRZ-01",
+      "order_id": "ORD-REF-01",
       "category": "refrigerator",
-      "model_preference": "Direct Cool Inverter Refrigerator (Medium)",
-      "target_qty": 3,
-      "primary_source": "Pickaboo",
-      "fallback_sources": [
-        "Electronics Bangladesh",
-        "Walton e-Plaza",
-        "My One",
-        "Minister"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_mfs_or_bank",
-      "amount_bdt": 0,
+      "target_qty": 7,
       "order_status": "pending",
       "payment_status": "pending",
       "payment_ref": null,
-      "confirmed_at": null
+      "selected_source": "My One",
+      "notes": "Primary dealer line batch"
     },
     {
-      "order_id": "ORD-FRZ-02",
-      "category": "refrigerator",
-      "model_preference": "Direct Cool / Frost Refrigerator (Large)",
-      "target_qty": 2,
-      "primary_source": "Electronics Bangladesh",
-      "fallback_sources": [
-        "Pickaboo",
-        "Transcom Digital",
-        "Best Electronics",
-        "My One"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_mfs_or_bank",
-      "amount_bdt": 0,
-      "order_status": "pending",
-      "payment_status": "pending",
-      "payment_ref": null,
-      "confirmed_at": null
-    },
-    {
-      "order_id": "ORD-FRZ-03",
-      "category": "refrigerator",
-      "model_preference": "Inverter Refrigerator (Fast-Moving)",
-      "target_qty": 2,
-      "primary_source": "Daraz Bangladesh",
-      "fallback_sources": [
-        "Pickaboo",
-        "Singer Bangladesh",
-        "Walton e-Plaza",
-        "My One"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_mfs_or_bank",
-      "amount_bdt": 0,
-      "order_status": "pending",
-      "payment_status": "pending",
-      "payment_ref": null,
-      "confirmed_at": null
-    },
-    {
-      "order_id": "ORD-PHN-01",
+      "order_id": "ORD-SMP-01",
       "category": "smartphone",
-      "model_preference": "Flagship / iPhone Series (17 Pro Max / 18 Series)",
-      "target_qty": 2,
-      "primary_source": "Gadget & Gear",
-      "fallback_sources": [
-        "Apple Gadgets BD",
-        "Pickaboo",
-        "Sumash Tech"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_emi_or_bank",
-      "amount_bdt": 0,
+      "target_qty": 6,
       "order_status": "pending",
       "payment_status": "pending",
       "payment_ref": null,
-      "confirmed_at": null
-    },
-    {
-      "order_id": "ORD-PHN-02",
-      "category": "smartphone",
-      "model_preference": "Mid-Range Smartphone (8GB/256GB)",
-      "target_qty": 2,
-      "primary_source": "Apple Gadgets BD",
-      "fallback_sources": [
-        "Pickaboo",
-        "Daraz Bangladesh",
-        "Sumash Tech"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_mfs_or_bank",
-      "amount_bdt": 0,
-      "order_status": "pending",
-      "payment_status": "pending",
-      "payment_ref": null,
-      "confirmed_at": null
-    },
-    {
-      "order_id": "ORD-PHN-03",
-      "category": "smartphone",
-      "model_preference": "Fast-Moving Smartphone",
-      "target_qty": 2,
-      "primary_source": "Pickaboo",
-      "fallback_sources": [
-        "Daraz Bangladesh",
-        "Apple Gadgets BD",
-        "Gadget & Gear"
-      ],
-      "selected_source": null,
-      "payment_method": "24/7_online_or_mfs_or_bank",
-      "amount_bdt": 0,
-      "order_status": "pending",
-      "payment_status": "pending",
-      "payment_ref": null,
-      "confirmed_at": null
+      "selected_source": "Pickaboo",
+      "notes": "Online platform batch"
     }
   ]
 }

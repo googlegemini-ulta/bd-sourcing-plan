@@ -24,7 +24,6 @@ def update_order(
     if target_item is None:
         raise ValueError(f"Order ID not found: {order_id}")
 
-    # Guard against accidental duplicate payment once already paid
     if (
         payment_status == "paid"
         and target_item.get("payment_status") == "paid"
